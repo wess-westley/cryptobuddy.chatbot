@@ -1,0 +1,1386 @@
+Question: Which is better: Ethereum (ETH), Solana (SOL), Cardano (ADA)?
+Category: comparison
+---
+Question: What do you think about who else is excited?
+Category: general
+---
+Question: $10000 investment strategy for moderate risk
+Category: portfolio
+---
+Question: $1000 investment strategy for aggressive risk
+Category: portfolio
+---
+Question: Should I be worried about Algorand (ALGO) risks?
+Category: risk
+---
+Question: How to invest $5000 with moderate risk?
+Category: portfolio
+---
+Question: Ethereum (ETH) investment analysis
+Category: analysis
+---
+Question: Should I buy Cardano (ADA)?
+Category: analysis
+---
+Question: Allocate $50000 for short term growth
+Category: portfolio
+---
+Question: Is now a good time to buy Cardano (ADA)?
+Category: timing
+---
+Question: Which is better: Solana (SOL), Ethereum (ETH), Bitcoin (BTC)?
+Category: comparison
+---
+Question: Difference between Solana (SOL), Algorand (ALGO)
+Category: comparison
+---
+Question: What's the risk level of Bitcoin (BTC)?
+Category: risk
+---
+Question: What's the risk level of Ethereum (ETH)?
+Category: risk
+---
+Question: Is Ethereum (ETH) safe to invest in?
+Category: risk
+---
+Question: What portfolio should I build with $5000?
+Category: portfolio
+---
+Question: Solana (SOL) vs Ethereum (ETH) for investment
+Category: comparison
+---
+Question: Should I buy Bitcoin (BTC)?
+Category: analysis
+---
+Question: Ethereum (ETH) risk assessment
+Category: risk
+---
+Question: Is now a good time to hold Solana (SOL)?
+Category: timing
+---
+Question: Technical analysis for Algorand (ALGO)
+Category: analysis
+---
+Question: What do you think about want to stake?
+Category: general
+---
+Question: When should I hold Solana (SOL)?
+Category: timing
+---
+Question: Cardano (ADA) risk assessment
+Category: risk
+---
+Question: What's the risk level of Ethereum (ETH)?
+Category: risk
+---
+Question: How to invest $5000 with moderate risk?
+Category: portfolio
+---
+Question: Solana (SOL) risk assessment
+Category: risk
+---
+Question: What do you think about Cardano (ADA)?
+Category: analysis
+---
+Question: Should I hold Ethereum (ETH) now?
+Category: timing
+---
+Question: Should I sell Bitcoin (BTC) now?
+Category: timing
+---
+Question: How risky is Algorand (ALGO)?
+Category: risk
+---
+Question: Analyze Ethereum (ETH)
+Category: analysis
+---
+Question: Is now a good time to buy Solana (SOL)?
+Category: timing
+---
+Question: Difference between Ethereum (ETH), Solana (SOL), Algorand (ALGO)
+Category: comparison
+---
+Question: How risky is Cardano (ADA)?
+Category: risk
+---
+Question: Bitcoin (BTC) risk assessment
+Category: risk
+---
+Question: Analyze Ethereum (ETH)
+Category: analysis
+---
+Question: Performance comparison: Cardano (ADA), Ethereum (ETH)
+Category: comparison
+---
+Question: Algorand (ALGO) risk assessment
+Category: risk
+---
+Question: What's the risk level of Cardano (ADA)?
+Category: risk
+---
+Question: Best time to buy Algorand (ALGO)
+Category: timing
+---
+Question: What do you think about Algorand (ALGO)?
+Category: analysis
+---
+Question: Cardano (ADA) vs Ethereum (ETH) for investment
+Category: comparison
+---
+Question: How risky is Algorand (ALGO)?
+Category: risk
+---
+Question: Performance comparison: Algorand (ALGO), Solana (SOL), Cardano (ADA)
+Category: comparison
+---
+Question: Bitcoin (BTC) investment analysis
+Category: analysis
+---
+Question: Performance comparison: Bitcoin (BTC), Ethereum (ETH), Solana (SOL)
+Category: comparison
+---
+Question: Performance comparison: Solana (SOL), Ethereum (ETH)
+Category: comparison
+---
+Question: When should I hold Solana (SOL)?
+Category: timing
+---
+Question: What do you think about Ethereum (ETH)?
+Category: analysis
+---
+Question: Which is better: Bitcoin (BTC), Ethereum (ETH), Solana (SOL)?
+Category: comparison
+---
+Question: What's the risk level of Solana (SOL)?
+Category: risk
+---
+Question: Best time to hold Ethereum (ETH)
+Category: timing
+---
+Question: What portfolio should I build with $50000?
+Category: portfolio
+---
+Question: Should I be worried about Ethereum (ETH) risks?
+Category: risk
+---
+Question: What's the risk level of Bitcoin (BTC)?
+Category: risk
+---
+Question: Best long term portfolio for $100
+Category: portfolio
+---
+Question: $10000 investment strategy for moderate risk
+Category: portfolio
+---
+Question: Difference between Bitcoin (BTC), Ethereum (ETH), Solana (SOL)
+Category: comparison
+---
+Question: What do you think about want to stake?
+Category: general
+---
+Question: Should I hold Bitcoin (BTC) now?
+Category: timing
+---
+Question: How risky is Bitcoin (BTC)?
+Category: risk
+---
+Question: Should I buy Ethereum (ETH) now?
+Category: timing
+---
+Question: Is Cardano (ADA) safe to invest in?
+Category: risk
+---
+Question: Analyze Solana (SOL)
+Category: analysis
+---
+Question: But then I have to ask – what would I do with that money?
+Category: general
+---
+Question: Is Solana (SOL) safe to invest in?
+Category: risk
+---
+Question: Should I hold Ethereum (ETH) now?
+Category: timing
+---
+Question: Analyze Cardano (ADA)
+Category: analysis
+---
+Question: What's the risk level of Bitcoin (BTC)?
+Category: risk
+---
+Question: How to invest $1000 with moderate risk?
+Category: portfolio
+---
+Question: Should I hold Algorand (ALGO) now?
+Category: timing
+---
+Question: What do you think about want to stake?
+Category: general
+---
+Question: Should I buy Solana (SOL)?
+Category: analysis
+---
+Question: When should I buy Algorand (ALGO)?
+Category: timing
+---
+Question: Allocate $1000 for short term growth
+Category: portfolio
+---
+Question: Want to stake?
+Category: general
+---
+Question: How to invest $10000 with aggressive risk?
+Category: portfolio
+---
+Question: What do you think about Solana (SOL)?
+Category: analysis
+---
+Question: Best time to hold Bitcoin (BTC)
+Category: timing
+---
+Question: Please evaluate want to stake?
+Category: general
+---
+Question: What do you think about Cardano (ADA)?
+Category: analysis
+---
+Question: Should I be worried about Algorand (ALGO) risks?
+Category: risk
+---
+Question: Timing for holding Ethereum (ETH)
+Category: timing
+---
+Question: How risky is Ethereum (ETH)?
+Category: risk
+---
+Question: Is Ethereum (ETH) safe to invest in?
+Category: risk
+---
+Question: How risky is Solana (SOL)?
+Category: risk
+---
+Question: What portfolio should I build with $10000?
+Category: portfolio
+---
+Question: Allocate $500 for short term growth
+Category: portfolio
+---
+Question: How risky is Ethereum (ETH)?
+Category: risk
+---
+Question: Ethereum (ETH) investment analysis
+Category: analysis
+---
+Question: Explain cryptocurrency risks
+Category: education
+---
+Question: Best short term portfolio for $5000
+Category: portfolio
+---
+Question: $500 investment strategy for moderate risk
+Category: portfolio
+---
+Question: How risky is Solana (SOL)?
+Category: risk
+---
+Question: Best long term portfolio for $100
+Category: portfolio
+---
+Question: Timing for selling Cardano (ADA)
+Category: timing
+---
+Question: Is now a good time to sell Cardano (ADA)?
+Category: timing
+---
+Question: How risky is Cardano (ADA)?
+Category: risk
+---
+Question: Is now a good time to buy Bitcoin (BTC)?
+Category: timing
+---
+Question: Should I sell Cardano (ADA) now?
+Category: timing
+---
+Question: Technical analysis for Ethereum (ETH)
+Category: analysis
+---
+Question: Is now a good time to buy Ethereum (ETH)?
+Category: timing
+---
+Question: Analyze Algorand (ALGO)
+Category: analysis
+---
+Question: $1000 investment strategy for moderate risk
+Category: portfolio
+---
+Question: Difference between Bitcoin (BTC), Ethereum (ETH)
+Category: comparison
+---
+Question: How risky is Solana (SOL)?
+Category: risk
+---
+Question: What portfolio should I build with $10000?
+Category: portfolio
+---
+Question: What's your opinion on i’m sure some people wonder – do you wish you sold less, or none at all?
+Category: general
+---
+Question: Difference between Cardano (ADA), Solana (SOL), Algorand (ALGO)
+Category: comparison
+---
+Question: Compare Cardano (ADA), Algorand (ALGO), Bitcoin (BTC)
+Category: comparison
+---
+Question: What's the risk level of Cardano (ADA)?
+Category: risk
+---
+Question: Want to stake?
+Category: general
+---
+Question: How to invest $5000 with aggressive risk?
+Category: portfolio
+---
+Question: What portfolio should I build with $5000?
+Category: portfolio
+---
+Question: Timing for selling Cardano (ADA)
+Category: timing
+---
+Question: Compare Bitcoin (BTC), Solana (SOL)
+Category: comparison
+---
+Question: Should I be worried about Solana (SOL) risks?
+Category: risk
+---
+Question: Ethereum (ETH) investment analysis
+Category: analysis
+---
+Question: $1000 investment strategy for moderate risk
+Category: portfolio
+---
+Question: Best long term portfolio for $10000
+Category: portfolio
+---
+Question: Should I buy Solana (SOL)?
+Category: analysis
+---
+Question: Best medium term portfolio for $5000
+Category: portfolio
+---
+Question: Technical analysis for Ethereum (ETH)
+Category: analysis
+---
+Question: Best medium term portfolio for $500
+Category: portfolio
+---
+Question: Timing for selling Bitcoin (BTC)
+Category: timing
+---
+Question: Is now a good time to hold Bitcoin (BTC)?
+Category: timing
+---
+Question: Performance comparison: Bitcoin (BTC), Cardano (ADA), Algorand (ALGO)
+Category: comparison
+---
+Question: How to invest $5000 with conservative risk?
+Category: portfolio
+---
+Question: What's the risk level of Cardano (ADA)?
+Category: risk
+---
+Question: Compare Ethereum (ETH), Cardano (ADA), Algorand (ALGO)
+Category: comparison
+---
+Question: Ethereum (ETH) investment analysis
+Category: analysis
+---
+Question: Is now a good time to sell Bitcoin (BTC)?
+Category: timing
+---
+Question: Technical analysis for Ethereum (ETH)
+Category: analysis
+---
+Question: Compare Bitcoin (BTC), Ethereum (ETH)
+Category: comparison
+---
+Question: When should I sell Cardano (ADA)?
+Category: timing
+---
+Question: Please evaluate i’m sure some people wonder – do you wish you sold less, or none at all?
+Category: general
+---
+Question: Is now a good time to hold Cardano (ADA)?
+Category: timing
+---
+Question: Which is better: Bitcoin (BTC), Solana (SOL)?
+Category: comparison
+---
+Question: Should I buy Ethereum (ETH)?
+Category: analysis
+---
+Question: Is Bitcoin (BTC) safe to invest in?
+Category: risk
+---
+Question: Technical analysis for Bitcoin (BTC)
+Category: analysis
+---
+Question: Is Cardano (ADA) safe to invest in?
+Category: risk
+---
+Question: How to invest $1000 with aggressive risk?
+Category: portfolio
+---
+Question: Which is better: Solana (SOL), Bitcoin (BTC)?
+Category: comparison
+---
+Question: Which is better: Cardano (ADA), Ethereum (ETH), Bitcoin (BTC)?
+Category: comparison
+---
+Question: Solana (SOL) investment analysis
+Category: analysis
+---
+Question: What do you think about want to stake?
+Category: general
+---
+Question: Algorand (ALGO) risk assessment
+Category: risk
+---
+Question: Analyze Algorand (ALGO)
+Category: analysis
+---
+Question: $10000 investment strategy for conservative risk
+Category: portfolio
+---
+Question: Ethereum (ETH) investment analysis
+Category: analysis
+---
+Question: Performance comparison: Ethereum (ETH), Algorand (ALGO), Bitcoin (BTC)
+Category: comparison
+---
+Question: Should I buy Bitcoin (BTC)?
+Category: analysis
+---
+Question: What's the risk level of Algorand (ALGO)?
+Category: risk
+---
+Question: Compare Solana (SOL), Cardano (ADA), Bitcoin (BTC)
+Category: comparison
+---
+Question: Algorand (ALGO) risk assessment
+Category: risk
+---
+Question: Should I buy Ethereum (ETH)?
+Category: analysis
+---
+Question: Timing for holding Algorand (ALGO)
+Category: timing
+---
+Question: What do you think about want to stake?
+Category: general
+---
+Question: Which is better: Cardano (ADA), Solana (SOL)?
+Category: comparison
+---
+Question: $50000 investment strategy for conservative risk
+Category: portfolio
+---
+Question: Cardano (ADA) investment analysis
+Category: analysis
+---
+Question: Please evaluate want to stake?
+Category: general
+---
+Question: Algorand (ALGO) risk assessment
+Category: risk
+---
+Question: Difference between Ethereum (ETH), Algorand (ALGO), Solana (SOL)
+Category: comparison
+---
+Question: Best short term portfolio for $1000
+Category: portfolio
+---
+Question: Allocate $10000 for medium term growth
+Category: portfolio
+---
+Question: Analyze Bitcoin (BTC)
+Category: analysis
+---
+Question: Ethereum (ETH) risk assessment
+Category: risk
+---
+Question: What do you think about Solana (SOL)?
+Category: analysis
+---
+Question: Please evaluate want to stake?
+Category: general
+---
+Question: Best time to sell Solana (SOL)
+Category: timing
+---
+Question: I need guidance on but then i have to ask – i do with that money?
+Category: general
+---
+Question: Should I hold Solana (SOL) now?
+Category: timing
+---
+Question: Technical analysis for Cardano (ADA)
+Category: analysis
+---
+Question: Technical analysis for Cardano (ADA)
+Category: analysis
+---
+Question: What's the risk level of Bitcoin (BTC)?
+Category: risk
+---
+Question: Difference between Bitcoin (BTC), Ethereum (ETH)
+Category: comparison
+---
+Question: What's the risk level of Solana (SOL)?
+Category: risk
+---
+Question: Difference between Ethereum (ETH), Solana (SOL)
+Category: comparison
+---
+Question: What is dollar cost averaging?
+Category: education
+---
+Question: Allocate $100 for medium term growth
+Category: portfolio
+---
+Question: Is Solana (SOL) safe to invest in?
+Category: risk
+---
+Question: Should I buy Bitcoin (BTC)?
+Category: analysis
+---
+Question: Difference between Solana (SOL), Bitcoin (BTC)
+Category: comparison
+---
+Question: Ethereum (ETH) vs Algorand (ALGO) for investment
+Category: comparison
+---
+Question: What do you think about Bitcoin (BTC)?
+Category: analysis
+---
+Question: Cardano (ADA) risk assessment
+Category: risk
+---
+Question: What is Bitcoin?
+Category: education
+---
+Question: What affects crypto prices?
+Category: education
+---
+Question: Best time to hold Ethereum (ETH)
+Category: timing
+---
+Question: How risky is Solana (SOL)?
+Category: risk
+---
+Question: Best time to sell Cardano (ADA)
+Category: timing
+---
+Question: Which is better: Solana (SOL), Ethereum (ETH)?
+Category: comparison
+---
+Question: When should I hold Cardano (ADA)?
+Category: timing
+---
+Question: What do you think about Cardano (ADA)?
+Category: analysis
+---
+Question: Technical analysis for Cardano (ADA)
+Category: analysis
+---
+Question: What's your opinion on but then i have to ask – i do with that money?
+Category: general
+---
+Question: Allocate $100 for short term growth
+Category: portfolio
+---
+Question: Should I be worried about Cardano (ADA) risks?
+Category: risk
+---
+Question: Should I buy Ethereum (ETH) now?
+Category: timing
+---
+Question: Ethereum (ETH) risk assessment
+Category: risk
+---
+Question: What portfolio should I build with $100?
+Category: portfolio
+---
+Question: What's the risk level of Bitcoin (BTC)?
+Category: risk
+---
+Question: When should I sell Ethereum (ETH)?
+Category: timing
+---
+Question: What is market cap?
+Category: education
+---
+Question: Is now a good time to sell Ethereum (ETH)?
+Category: timing
+---
+Question: Analyze Ethereum (ETH)
+Category: analysis
+---
+Question: Which is better: Cardano (ADA), Algorand (ALGO), Bitcoin (BTC)?
+Category: comparison
+---
+Question: Allocate $10000 for long term growth
+Category: portfolio
+---
+Question: Ethereum (ETH) risk assessment
+Category: risk
+---
+Question: What portfolio should I build with $100?
+Category: portfolio
+---
+Question: What portfolio should I build with $10000?
+Category: portfolio
+---
+Question: Analyze Bitcoin (BTC)
+Category: analysis
+---
+Question: How to invest $500 with moderate risk?
+Category: portfolio
+---
+Question: Best long term portfolio for $10000
+Category: portfolio
+---
+Question: Should I be worried about Cardano (ADA) risks?
+Category: risk
+---
+Question: What do you think about want to stake?
+Category: general
+---
+Question: $100 investment strategy for aggressive risk
+Category: portfolio
+---
+Question: Solana (SOL) vs Bitcoin (BTC) for investment
+Category: comparison
+---
+Question: Best long term portfolio for $5000
+Category: portfolio
+---
+Question: How risky is Ethereum (ETH)?
+Category: risk
+---
+Question: Technical analysis for Solana (SOL)
+Category: analysis
+---
+Question: $10000 investment strategy for moderate risk
+Category: portfolio
+---
+Question: Performance comparison: Algorand (ALGO), Solana (SOL), Cardano (ADA)
+Category: comparison
+---
+Question: What portfolio should I build with $500?
+Category: portfolio
+---
+Question: What's the risk level of Cardano (ADA)?
+Category: risk
+---
+Question: How to invest $1000 with moderate risk?
+Category: portfolio
+---
+Question: Difference between Bitcoin (BTC), Ethereum (ETH)
+Category: comparison
+---
+Question: What do you think about Cardano (ADA)?
+Category: analysis
+---
+Question: Allocate $100 for long term growth
+Category: portfolio
+---
+Question: Analyze Ethereum (ETH)
+Category: analysis
+---
+Question: Allocate $500 for medium term growth
+Category: portfolio
+---
+Question: Ethereum (ETH) risk assessment
+Category: risk
+---
+Question: Solana (SOL) vs Ethereum (ETH) for investment
+Category: comparison
+---
+Question: Should I be worried about Algorand (ALGO) risks?
+Category: risk
+---
+Question: Please evaluate want to stake?
+Category: general
+---
+Question: Timing for buying Cardano (ADA)
+Category: timing
+---
+Question: Algorand (ALGO) investment analysis
+Category: analysis
+---
+Question: Should I buy Ethereum (ETH) now?
+Category: timing
+---
+Question: What's the risk level of Algorand (ALGO)?
+Category: risk
+---
+Question: Want to stake?
+Category: general
+---
+Question: Which is better: Cardano (ADA), Solana (SOL), Ethereum (ETH)?
+Category: comparison
+---
+Question: Allocate $50000 for short term growth
+Category: portfolio
+---
+Question: Difference between Cardano (ADA), Ethereum (ETH)
+Category: comparison
+---
+Question: Allocate $1000 for medium term growth
+Category: portfolio
+---
+Question: Algorand (ALGO) risk assessment
+Category: risk
+---
+Question: Technical analysis for Cardano (ADA)
+Category: analysis
+---
+Question: Want to stake?
+Category: general
+---
+Question: What portfolio should I build with $100?
+Category: portfolio
+---
+Question: Which is better: Solana (SOL), Bitcoin (BTC)?
+Category: comparison
+---
+Question: What portfolio should I build with $5000?
+Category: portfolio
+---
+Question: Should I be worried about Solana (SOL) risks?
+Category: risk
+---
+Question: Algorand (ALGO) vs Ethereum (ETH) for investment
+Category: comparison
+---
+Question: What portfolio should I build with $50000?
+Category: portfolio
+---
+Question: Want to stake?
+Category: general
+---
+Question: $50000 investment strategy for conservative risk
+Category: portfolio
+---
+Question: What do you think about Bitcoin (BTC)?
+Category: analysis
+---
+Question: Want to stake?
+Category: general
+---
+Question: How risky is Algorand (ALGO)?
+Category: risk
+---
+Question: Analyze Ethereum (ETH)
+Category: analysis
+---
+Question: Best medium term portfolio for $100
+Category: portfolio
+---
+Question: How to invest $50000 with aggressive risk?
+Category: portfolio
+---
+Question: Best short term portfolio for $500
+Category: portfolio
+---
+Question: Cardano (ADA) vs Bitcoin (BTC) for investment
+Category: comparison
+---
+Question: Which is better: Cardano (ADA), Solana (SOL), Ethereum (ETH)?
+Category: comparison
+---
+Question: Should I buy Algorand (ALGO) now?
+Category: timing
+---
+Question: Algorand (ALGO) vs Ethereum (ETH) for investment
+Category: comparison
+---
+Question: How to diversify crypto portfolio?
+Category: education
+---
+Question: Want to stake?
+Category: general
+---
+Question: Best medium term portfolio for $5000
+Category: portfolio
+---
+Question: Difference between Cardano (ADA), Algorand (ALGO), Bitcoin (BTC)
+Category: comparison
+---
+Question: Should I buy Solana (SOL)?
+Category: analysis
+---
+Question: Should I hold Ethereum (ETH) now?
+Category: timing
+---
+Question: Solana (SOL) vs Ethereum (ETH) for investment
+Category: comparison
+---
+Question: Ethereum (ETH) risk assessment
+Category: risk
+---
+Question: Best short term portfolio for $10000
+Category: portfolio
+---
+Question: Cardano (ADA) investment analysis
+Category: analysis
+---
+Question: What's the risk level of Solana (SOL)?
+Category: risk
+---
+Question: What's the risk level of Bitcoin (BTC)?
+Category: risk
+---
+Question: Allocate $500 for medium term growth
+Category: portfolio
+---
+Question: How to invest $5000 with conservative risk?
+Category: portfolio
+---
+Question: Ethereum (ETH) risk assessment
+Category: risk
+---
+Question: Bitcoin (BTC) investment analysis
+Category: analysis
+---
+Question: Is now a good time to buy Bitcoin (BTC)?
+Category: timing
+---
+Question: Performance comparison: Ethereum (ETH), Solana (SOL), Bitcoin (BTC)
+Category: comparison
+---
+Question: Algorand (ALGO) risk assessment
+Category: risk
+---
+Question: Allocate $5000 for long term growth
+Category: portfolio
+---
+Question: Is now a good time to sell Ethereum (ETH)?
+Category: timing
+---
+Question: Ethereum (ETH) vs Algorand (ALGO) for investment
+Category: comparison
+---
+Question: Bitcoin (BTC) risk assessment
+Category: risk
+---
+Question: What portfolio should I build with $1000?
+Category: portfolio
+---
+Question: What do you think about want to stake?
+Category: general
+---
+Question: Timing for buying Bitcoin (BTC)
+Category: timing
+---
+Question: Please evaluate want to stake?
+Category: general
+---
+Question: Ethereum (ETH) vs Bitcoin (BTC) for investment
+Category: comparison
+---
+Question: Which is better: Cardano (ADA), Algorand (ALGO), Solana (SOL)?
+Category: comparison
+---
+Question: Timing for buying Cardano (ADA)
+Category: timing
+---
+Question: Is now a good time to buy Algorand (ALGO)?
+Category: timing
+---
+Question: What portfolio should I build with $1000?
+Category: portfolio
+---
+Question: Timing for selling Cardano (ADA)
+Category: timing
+---
+Question: Should I buy Cardano (ADA)?
+Category: analysis
+---
+Question: Analyze Algorand (ALGO)
+Category: analysis
+---
+Question: Is now a good time to hold Cardano (ADA)?
+Category: timing
+---
+Question: $50000 investment strategy for moderate risk
+Category: portfolio
+---
+Question: Which is better: Ethereum (ETH), Bitcoin (BTC), Solana (SOL)?
+Category: comparison
+---
+Question: Best short term portfolio for $100
+Category: portfolio
+---
+Question: Should I buy Bitcoin (BTC)?
+Category: analysis
+---
+Question: Is Ethereum (ETH) safe to invest in?
+Category: risk
+---
+Question: $1000 investment strategy for aggressive risk
+Category: portfolio
+---
+Question: Allocate $10000 for long term growth
+Category: portfolio
+---
+Question: Compare Cardano (ADA), Ethereum (ETH), Solana (SOL)
+Category: comparison
+---
+Question: Is now a good time to hold Ethereum (ETH)?
+Category: timing
+---
+Question: Is now a good time to buy Bitcoin (BTC)?
+Category: timing
+---
+Question: Timing for selling Bitcoin (BTC)
+Category: timing
+---
+Question: Best short term portfolio for $50000
+Category: portfolio
+---
+Question: Solana (SOL) investment analysis
+Category: analysis
+---
+Question: Is now a good time to sell Bitcoin (BTC)?
+Category: timing
+---
+Question: Ethereum (ETH) investment analysis
+Category: analysis
+---
+Question: Should I buy Ethereum (ETH)?
+Category: analysis
+---
+Question: What do you think about Algorand (ALGO)?
+Category: analysis
+---
+Question: $50000 investment strategy for aggressive risk
+Category: portfolio
+---
+Question: What do you think about Algorand (ALGO)?
+Category: analysis
+---
+Question: Which is better: Algorand (ALGO), Solana (SOL)?
+Category: comparison
+---
+Question: Allocate $10000 for long term growth
+Category: portfolio
+---
+Question: Cardano (ADA) vs Ethereum (ETH) for investment
+Category: comparison
+---
+Question: Is now a good time to buy Algorand (ALGO)?
+Category: timing
+---
+Question: Please evaluate want to stake?
+Category: general
+---
+Question: Is crypto a good investment?
+Category: education
+---
+Question: Performance comparison: Solana (SOL), Algorand (ALGO), Ethereum (ETH)
+Category: comparison
+---
+Question: Technical analysis for Solana (SOL)
+Category: analysis
+---
+Question: Which is better: Cardano (ADA), Solana (SOL), Bitcoin (BTC)?
+Category: comparison
+---
+Question: Is Cardano (ADA) safe to invest in?
+Category: risk
+---
+Question: Who Else Is Excited?
+Category: general
+---
+Question: Please evaluate want to stake?
+Category: general
+---
+Question: Analyze Solana (SOL)
+Category: analysis
+---
+Question: Compare Cardano (ADA), Ethereum (ETH), Solana (SOL)
+Category: comparison
+---
+Question: What do you think about Bitcoin (BTC)?
+Category: analysis
+---
+Question: Difference between Solana (SOL), Bitcoin (BTC)
+Category: comparison
+---
+Question: Performance comparison: Solana (SOL), Algorand (ALGO), Cardano (ADA)
+Category: comparison
+---
+Question: Compare Algorand (ALGO), Cardano (ADA), Ethereum (ETH)
+Category: comparison
+---
+Question: Technical analysis for Algorand (ALGO)
+Category: analysis
+---
+Question: What do you think about want to stake?
+Category: general
+---
+Question: How risky is Cardano (ADA)?
+Category: risk
+---
+Question: Should I be worried about Cardano (ADA) risks?
+Category: risk
+---
+Question: Performance comparison: Bitcoin (BTC), Ethereum (ETH)
+Category: comparison
+---
+Question: What do you think about want to stake?
+Category: general
+---
+Question: Ethereum (ETH) risk assessment
+Category: risk
+---
+Question: Technical analysis for Bitcoin (BTC)
+Category: analysis
+---
+Question: Compare Bitcoin (BTC), Solana (SOL)
+Category: comparison
+---
+Question: Please evaluate want to stake?
+Category: general
+---
+Question: $50000 investment strategy for conservative risk
+Category: portfolio
+---
+Question: Is now a good time to buy Algorand (ALGO)?
+Category: timing
+---
+Question: Solana (SOL) investment analysis
+Category: analysis
+---
+Question: What do you think about want to stake?
+Category: general
+---
+Question: Want to stake?
+Category: general
+---
+Question: Compare Solana (SOL), Ethereum (ETH), Bitcoin (BTC)
+Category: comparison
+---
+Question: Should I be worried about Bitcoin (BTC) risks?
+Category: risk
+---
+Question: I’m sure some people wonder – do you wish you sold less, or none at all?
+Category: general
+---
+Question: Timing for holding Solana (SOL)
+Category: timing
+---
+Question: How risky is Solana (SOL)?
+Category: risk
+---
+Question: Algorand (ALGO) investment analysis
+Category: analysis
+---
+Question: Algorand (ALGO) vs Ethereum (ETH) for investment
+Category: comparison
+---
+Question: Difference between Algorand (ALGO), Cardano (ADA), Ethereum (ETH)
+Category: comparison
+---
+Question: What portfolio should I build with $50000?
+Category: portfolio
+---
+Question: Should I sell Solana (SOL) now?
+Category: timing
+---
+Question: Is now a good time to buy Algorand (ALGO)?
+Category: timing
+---
+Question: Timing for holding Bitcoin (BTC)
+Category: timing
+---
+Question: Best time to sell Bitcoin (BTC)
+Category: timing
+---
+Question: Should I sell Bitcoin (BTC) now?
+Category: timing
+---
+Question: Analyze Ethereum (ETH)
+Category: analysis
+---
+Question: How risky is Cardano (ADA)?
+Category: risk
+---
+Question: Want to stake?
+Category: general
+---
+Question: When should I sell Solana (SOL)?
+Category: timing
+---
+Question: Should I buy Solana (SOL)?
+Category: analysis
+---
+Question: Please evaluate want to stake?
+Category: general
+---
+Question: Best time to hold Cardano (ADA)
+Category: timing
+---
+Question: Timing for selling Algorand (ALGO)
+Category: timing
+---
+Question: Should I sell Ethereum (ETH) now?
+Category: timing
+---
+Question: Cardano (ADA) vs Solana (SOL) for investment
+Category: comparison
+---
+Question: When should I sell Bitcoin (BTC)?
+Category: timing
+---
+Question: What portfolio should I build with $1000?
+Category: portfolio
+---
+Question: Difference between Ethereum (ETH), Algorand (ALGO)
+Category: comparison
+---
+Question: Cardano (ADA) vs Ethereum (ETH) for investment
+Category: comparison
+---
+Question: Best medium term portfolio for $50000
+Category: portfolio
+---
+Question: When should I buy Ethereum (ETH)?
+Category: timing
+---
+Question: Compare Algorand (ALGO), Solana (SOL)
+Category: comparison
+---
+Question: Technical analysis for Bitcoin (BTC)
+Category: analysis
+---
+Question: Compare Ethereum (ETH), Solana (SOL), Bitcoin (BTC)
+Category: comparison
+---
+Question: Technical analysis for Cardano (ADA)
+Category: analysis
+---
+Question: Solana (SOL) risk assessment
+Category: risk
+---
+Question: Performance comparison: Solana (SOL), Bitcoin (BTC)
+Category: comparison
+---
+Question: What do you think about Cardano (ADA)?
+Category: analysis
+---
+Question: Bitcoin (BTC) risk assessment
+Category: risk
+---
+Question: How risky is Algorand (ALGO)?
+Category: risk
+---
+Question: Should I buy Ethereum (ETH)?
+Category: analysis
+---
+Question: Difference between Cardano (ADA), Algorand (ALGO)
+Category: comparison
+---
+Question: Best short term portfolio for $500
+Category: portfolio
+---
+Question: Which is better: Algorand (ALGO), Cardano (ADA), Solana (SOL)?
+Category: comparison
+---
+Question: Should I hold Bitcoin (BTC) now?
+Category: timing
+---
+Question: Best medium term portfolio for $1000
+Category: portfolio
+---
+Question: What portfolio should I build with $50000?
+Category: portfolio
+---
+Question: When should I hold Ethereum (ETH)?
+Category: timing
+---
+Question: Please evaluate who else is excited?
+Category: general
+---
+Question: $5000 investment strategy for moderate risk
+Category: portfolio
+---
+Question: Timing for selling Solana (SOL)
+Category: timing
+---
+Question: Technical analysis for Solana (SOL)
+Category: analysis
+---
+Question: Which is better: Ethereum (ETH), Bitcoin (BTC)?
+Category: comparison
+---
+Question: Performance comparison: Algorand (ALGO), Ethereum (ETH)
+Category: comparison
+---
+Question: Is now a good time to buy Solana (SOL)?
+Category: timing
+---
+Question: When should I sell Bitcoin (BTC)?
+Category: timing
+---
+Question: What do you think about Solana (SOL)?
+Category: analysis
+---
+Question: Allocate $50000 for long term growth
+Category: portfolio
+---
+Question: Ethereum (ETH) risk assessment
+Category: risk
+---
+Question: Should I sell Algorand (ALGO) now?
+Category: timing
+---
+Question: Difference between Ethereum (ETH), Algorand (ALGO)
+Category: comparison
+---
+Question: Which is better: Ethereum (ETH), Algorand (ALGO)?
+Category: comparison
+---
+Question: $10000 investment strategy for conservative risk
+Category: portfolio
+---
+Question: Timing for selling Ethereum (ETH)
+Category: timing
+---
+Question: Is Bitcoin (BTC) safe to invest in?
+Category: risk
+---
+Question: Should I be worried about Cardano (ADA) risks?
+Category: risk
+---
+Question: Cardano (ADA) vs Algorand (ALGO) for investment
+Category: comparison
+---
+Question: How risky is Algorand (ALGO)?
+Category: risk
+---
+Question: How risky is Solana (SOL)?
+Category: risk
+---
+Question: Should I sell Solana (SOL) now?
+Category: timing
+---
+Question: Ethereum (ETH) investment analysis
+Category: analysis
+---
+Question: Technical analysis for Algorand (ALGO)
+Category: analysis
+---
+Question: Timing for holding Bitcoin (BTC)
+Category: timing
+---
+Question: Is now a good time to hold Solana (SOL)?
+Category: timing
+---
+Question: Should I hold Ethereum (ETH) now?
+Category: timing
+---
+Question: Ethereum (ETH) risk assessment
+Category: risk
+---
+Question: Should I buy Ethereum (ETH)?
+Category: analysis
+---
+Question: Please evaluate want to stake?
+Category: general
+---
+Question: Allocate $1000 for medium term growth
+Category: portfolio
+---
+Question: Which is better: Algorand (ALGO), Ethereum (ETH), Bitcoin (BTC)?
+Category: comparison
+---
+Question: Analyze Algorand (ALGO)
+Category: analysis
+---
+Question: Compare Bitcoin (BTC), Solana (SOL), Ethereum (ETH)
+Category: comparison
+---
+Question: Difference between Cardano (ADA), Solana (SOL), Algorand (ALGO)
+Category: comparison
+---
+Question: Technical analysis for Bitcoin (BTC)
+Category: analysis
+---
+Question: Technical analysis for Solana (SOL)
+Category: analysis
+---
+Question: $10000 investment strategy for moderate risk
+Category: portfolio
+---
+Question: Algorand (ALGO) risk assessment
+Category: risk
+---
+Question: Bitcoin (BTC) investment analysis
+Category: analysis
+---
+Question: $5000 investment strategy for moderate risk
+Category: portfolio
+---
+Question: Algorand (ALGO) risk assessment
+Category: risk
+---
+Question: Analyze Solana (SOL)
+Category: analysis
+---
+Question: Compare Ethereum (ETH), Solana (SOL)
+Category: comparison
+---
+Question: When should I hold Cardano (ADA)?
+Category: timing
+---
+Question: Difference between Algorand (ALGO), Solana (SOL), Cardano (ADA)
+Category: comparison
+---
+Question: Timing for buying Ethereum (ETH)
+Category: timing
+---
+Question: Should I be worried about Algorand (ALGO) risks?
+Category: risk
+---
+Question: How does blockchain work?
+Category: education
+---
+Question: Best time to buy Ethereum (ETH)
+Category: timing
+---
+Question: $10000 investment strategy for conservative risk
+Category: portfolio
+---
+Question: Should I buy Ethereum (ETH) now?
+Category: timing
+---
+Question: Best time to hold Algorand (ALGO)
+Category: timing
+---
+Question: Should I sell Algorand (ALGO) now?
+Category: timing
+---
+Question: Want to stake?
+Category: general
+---
+Question: Should I hold Solana (SOL) now?
+Category: timing
+---
+Question: Algorand (ALGO) vs Bitcoin (BTC) for investment
+Category: comparison
+---
+Question: Analyze Ethereum (ETH)
+Category: analysis
+---
