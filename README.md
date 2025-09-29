@@ -18,6 +18,8 @@ It combines **rule-based expert system logic** with **machine learning training 
   - "Compare Bitcoin and Ethereum"
   - "Show me a long-term portfolio with $1000"
   - "Is Dogecoin risky?"
+ 
+- see me as i use the boot on my linked account posts..https://www.linkedin.com/posts/activity-7376956911444824064-NoIX?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEfLXLkBlRe4tCU9pWmddGUf_UUm0-KpMrw
 
 ---
 
